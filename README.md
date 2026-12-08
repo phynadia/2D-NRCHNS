@@ -2,7 +2,7 @@
 A source code for the pseudospectral solver for the two-dimensional Nonreciprocal Cahn-Hilliard-Navier-Stokes equations.
 
 Author: Nadia Bihari Padhan (nadia_bihari.padhan@tu-dresden.de).
-
+Cite at https://arxiv.org/pdf/2602.06928
 Institute: Institute of Scientific Computing, TU Dresden, Germany.
 
 DNSs of coupled Cahn-Hilliard-Navier-Stokes equations using pseudospectral method.
