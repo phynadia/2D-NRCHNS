@@ -4,7 +4,7 @@ A source code for the pseudospectral solver for the two-dimensional Nonreciproca
 Author: Nadia Bihari Padhan (nadia_bihari.padhan@tu-dresden.de).
 Institute: Institute of Scientific Computing, TU Dresden, Germany.
 
-Cite at Non-reciprocal Binary-fluid Turbulence, Biswajit Maji, Nadia Bihari Padhan†, Axel Voigt, and Rahul Pandit (https://arxiv.org/pdf/2602.06928)
+Cite at Non-reciprocal Binary-fluid Turbulence, Biswajit Maji, Nadia Bihari Padhan, Axel Voigt, and Rahul Pandit (https://arxiv.org/pdf/2602.06928)
 
 DNSs of coupled Cahn-Hilliard-Navier-Stokes equations using pseudospectral method.
 
