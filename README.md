@@ -8,9 +8,10 @@ Cite at Non-reciprocal Binary-fluid Turbulence, Biswajit Maji, Nadia Bihari Padh
 
 DNSs of coupled Cahn-Hilliard-Navier-Stokes equations using pseudospectral method.
 
-main program: main.c parameters and global variables: global.h all macros: macro.h
+main program: main.cu, 
+parameters and global variables: global.h 
 
-Time integration: etdRK-2 method.
+Time integration: etdRK-2 method (etd_rk2.cu).
 
 The program involves calculations for nonreciprocal Cahn-Hilliard-Navier-Stokes (NRCHNS) equations.
 
